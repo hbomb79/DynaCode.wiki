@@ -1,5 +1,5 @@
 # Helpful Links
 - [[Getting Started]]
 - [[Tutorials]]
-- [[Source Documentation-Documentation]]
+- [[Source Documentation|Documentation]]
 - [[Testing]]
