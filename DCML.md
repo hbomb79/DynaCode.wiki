@@ -103,3 +103,6 @@ app:run()
 Go ahead and run this code, when its running mess around with the button. Click on it, drag around etc.. When you click on the button, and then release the mouse while still hovering on the button the program will crash because our controller function is calling `error`. Your screen should look like this when you click the button:
 
 ![DynaCode Crash Screenshot](http://puu.sh/lMtKT/f9dc530187.png)
+
+### More
+Check [[this|DCML---Custom-Parsers]] page out for more info on the Lua structure for parsed XML
