@@ -25,6 +25,6 @@ Once executed all files will have access to DynaCode's library.
 #### What now?
 Now that you have DynaCode loaded its time to use it, the following pages provide good resources for learning how to use DynaCode correctly and efficiently.
 
-- [[Applications|Application]]
-- [[Stage Basics|Stage]]
-- [[Understanding Nodes|Node]]
+- [[Applications|Applications]]
+- [[Stage Basics|Stages]]
+- [[Understanding Nodes|Nodes]]
