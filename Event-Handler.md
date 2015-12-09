@@ -2,7 +2,7 @@ DynaCode like most ComputerCraft framebuffers runs from a `while` loop. The whil
 
 When an event is captured it is [[processed and converted|Event Creation]] into a DynaCode Event instance. [[Daemons]] and other processes may like to capture these events without having to wrap the DynaCode engine in their own engine.
 
-This is why an [[Application Instance|Application]] exposes an EventManager. The manager allows you to register, remove and 'ship' to event handlers. This feature is very helpful for Daemons or custom listeners.
+This is why an [[Application Instance|Doc-Application]] exposes an EventManager. The manager allows you to register, remove and 'ship' to event handlers. This feature is very helpful for Daemons or custom listeners.
 
 To begin, you must first create an application instance which, throughout this tutorial will be `app`. Once created, you can then access `app.event` to grab the EventHandler, this will be `eventHandler` throughout this tutorial
 
@@ -77,6 +77,6 @@ print( event:type() ) --> class type
 ```
 
 #### I still need help
-To learn more about Applications click [[here|Applications]]
+To learn more about Applications click [[here|Doc-Application]]
 
 To learn more about event objects [[here|Events]] is where you need to go
