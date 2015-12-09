@@ -77,6 +77,6 @@ print( event:type() ) --> class type
 ```
 
 #### I still need help
-To learn more about Applications click [[here|Doc-Application]]
+To learn more about Applications click [[here|Applications]]
 
 To learn more about event objects [[here|Events]] is where you need to go
