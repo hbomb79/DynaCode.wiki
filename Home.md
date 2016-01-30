@@ -1,3 +1,5 @@
+**_Please note: I will be moving away from the GitHub wiki and instead using [my own website to host documentation](http://harryfelton.web44.net/dynacode/docs)_**
+
 DynaCode
 ==
 
